@@ -1,5 +1,5 @@
 # ─────────────────────────────────────────
-# Base de données MariaDB
+# Base de données MySQL
 # ─────────────────────────────────────────
 db:
   image: mysql:8
